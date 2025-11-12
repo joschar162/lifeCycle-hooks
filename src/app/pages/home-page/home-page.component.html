@@ -1,0 +1,10 @@
+<h1>Home Page</h1>
+<hr />
+
+<h2>Tradicional {{ traditionalProperty }}</h2>
+<h2>Signal {{ signalProperty() }}</h2>
+
+<button (click)="changeTradicional()">Cambiar Tradicional</button>
+<button (click)="changeSignal()">Cambiar Señal</button>
+
+<app-title [title]="signalProperty()"></app-title>
